@@ -1,0 +1,6 @@
+import { ArrowDown } from 'lucide-react';
+import { student } from '../data/student';
+import { StudentInfo } from '../components/StudentInfo';
+import { TableOfContents } from '../components/TableOfContents';
+import { PrintButton } from '../components/PrintButton';
+export default function Home() { return <main className="page-shell home-page"><section className="home-hero"><div className="hero-copy"><span className="eyebrow">DIGITAL LABORATORY RECORD · {student.academicYear}</span><h1>{student.courseTitle}</h1><p className="home-subtitle">{student.recordTitle}</p><p className="hero-description">A structured record of practical work, observations, and the technologies used to build modern web applications.</p><div className="hero-actions"><a className="primary-button" href="#contents">Explore the record <ArrowDown size={16}/></a><PrintButton/></div></div><div className="hero-index" aria-hidden="true"><span>ACADEMIC</span><strong>26</strong><i>—</i><strong>27</strong><small>CT · BATCH A</small></div></section><StudentInfo/><div id="contents"><TableOfContents/></div><div className="home-note"><span>RECORD NOTE</span><p>Experiment entries are organized for clear reading on screen and clean printing for academic submission.</p></div></main>; }

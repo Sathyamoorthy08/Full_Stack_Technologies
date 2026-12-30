@@ -1,0 +1,3 @@
+import { experiments } from '../data/experiments';
+import { ExperimentCard } from './ExperimentCard';
+export function TableOfContents() { return <section className="contents-section" aria-labelledby="contents-title"><div className="section-heading"><div><span className="eyebrow">RECORD INDEX</span><h2 id="contents-title">Table of contents</h2></div><span className="count-pill">{String(experiments.length).padStart(2,'0')} {experiments.length === 1 ? 'experiment' : 'experiments'}</span></div><div className="experiment-list">{experiments.map(item => <ExperimentCard key={item.number} experiment={item}/>)}</div></section>; }
